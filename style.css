@@ -1,0 +1,311 @@
+*{
+    text-decoration: none;
+    margin: 0;
+    padding: 0px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+    background-color: #010101;
+}
+
+.wrapper{
+    width: 1200px;
+    margin: auto;
+    position: relative;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    float: left;
+    font-family: "Poppins";
+    color:#b6895b;
+}
+
+.menu{
+    float: right;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: rgba(1, 1, 1, 0.8);
+  border-bottom: 1px solid #654c32;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li{
+    float: left;
+}
+
+nav ul li a{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+section{
+    margin: auto;
+    display: flex;
+}
+
+.kolom{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.kolom .deskripsi,
+p{
+    font-family: "Poppins";
+    font-size: 20px;
+    color:#ffffff;
+}
+
+.hero{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url('IMG/header-bg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 30%;
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(1,1,3,1) 8%, rgba(255,255,255,0), 50%);
+}
+
+.hero .content {
+  padding: 0px 50px 0px 50px;
+  max-width: 60rem;
+}
+
+.hero .content h1 {
+  font-size: 50px;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(1,1,3,0.5);
+  line-height: 1.2;
+}
+
+.hero .content h1 span {
+  color: #50350c;
+}
+
+.hero .content .kolom .teks{
+    border-right: 5px solid;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: 
+        typing 5s steps(20),
+        cursor .2s step-end infinite alternate;
+}
+
+/*cursor blinking*/
+@keyframes cursor{
+    50% {
+        border-color: transparent;
+    }
+}
+
+/*typing effect*/
+@keyframes typing{
+    from{
+        width:0;
+    }
+}
+
+.btn-beli {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-size: 1.4rem;
+  color: #ffffff;
+  background-color: #996b3e;
+  border-radius: 100%;
+}
+
+.btn-beli:hover{
+    background-color: #835900;
+}
+
+h1{
+  font-size: 35px;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(1,1,3,0.5);
+  line-height: 1.2;
+}
+
+h1 span{
+    background-color: rgb(168, 142, 109);
+    color:#5f3b17;  
+}
+
+h2{
+    font-weight: 800;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #E8C999;
+    width: 100%;
+    line-height: 50px;
+}
+
+.tengah{
+    text-align: center;
+    width: 100%;
+}
+
+.menu-list{
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.kartu-menu{
+    width: 20%;
+    margin: 0 auto;
+}
+
+.kartu-menu img{
+    width: 80%;
+    border-radius: 50%;
+}
+
+.kartu-menu p{
+    font-weight: 800;
+    font-size: 25px;
+    text-align: center;
+    color: #af894f;
+}
+
+#beli{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+  background-image: linear-gradient(black, #4b3a20);
+  padding: 40px 40px;
+  color: white;
+}
+
+#saran{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+  background-image: linear-gradient(#3b290c, black);
+  padding: 40px 40px;
+  color: white;
+}
+
+.saran .row,
+.beli .row{
+  display: flex;
+  margin-top: 30px;
+}
+
+.saran .row .form,
+.beli .row .form{
+    width: 100%;
+}
+
+.saran .row form .input-group,
+.beli .row .form .input-group{
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  background-color: #ffffff;
+}
+
+.saran .row .form .input-group input,
+.saran .form textarea,
+.beli .row .form .input-group input{
+    font-size: 20px;
+    padding: 35px;
+}
+
+.saran .row form .tombol {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 15px;
+  font-size: 20px;
+  color: #ffffff;
+  background-color: #835900;
+  border-radius: 80%;
+  cursor: pointer;
+}
+
+.saran .row form .tombol:hover {
+    background-color:#E8C999;
+}
+
+#kontak{
+    padding: 50px 0px 50px 50px;
+}
+
+.footer{
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.footer-section{
+    width: 20%;
+    margin: 0 auto;
+}
+
+.footer-section img{
+    margin-right: 5px;
+    border-radius: 20px;
+}
+
+h3{
+    font-family: "Poppins";
+    font-weight: 800;
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: #996b3e;
+    width: 100%;
+    line-height: 50px;
+}
+
+#copyright{
+    text-align: left;
+    width: 100%;
+    padding: 10px 0px 10px 0px;
+    margin-top: 8px;
+}
